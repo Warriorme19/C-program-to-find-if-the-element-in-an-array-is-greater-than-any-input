@@ -1,0 +1,16 @@
+//C program to find if the element in an array is greater than any input
+#include <stdio.h>
+
+int main()
+{   int x=4;
+    int i;
+    int num[5]={1,23,4,90,100};
+
+  for (i=0; i<=4; i++){
+      if (num[i]>x){
+          printf("%d", num[i]);
+      }
+      printf("\n");
+  }
+    return 0;
+}
